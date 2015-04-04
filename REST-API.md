@@ -20,6 +20,10 @@ Here comes a list of all REST URL's available in PerfRepo.
    * POST `/rest/testExecution/addValue` - add value to existing test execution
    * GET `/rest/testExecution/attachment/{attachmentId}` - get attachment
    * POST `/rest/testExecution/{testExecutionId}/addAttachment` - add new attachment to an existing test execution
+* Reports related methods
+   * GET `/rest/report/{reportId}` - get report with all properties
+   * POST `/rest/report/create` - create a new report
+   * DELETE `/rest/report/{reportId}` - delete reporn and its properties
 * Returned HTTP statuses
    * GET methods, on success, return HTTP STATUS 200 (OK) with requested entity
    * POST methods, on success, return HTTP STATUS 201 (Created) with properly set Location header, returned entity contains id of newly created object
@@ -71,9 +75,20 @@ Communication between client and server is done via XML, so we need to know the 
     </values>
 </testExecution>
 ``` 
-
 * Attachment - TBD
 * Metric - TBD
+* Report - at the first sign, the structure of properties has extra `entry` tag and the `key` is repeated twice. This is done because they're internally stored as Map for easier manipulation. Also note the `user` attribute, because every report is assigned to specific user. Allowed options for `type` are (so far) `Metric` and `TestGroupReport`.
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<report name="report" type="TestReport" user="perfrepouser">
+    <properties>
+        <entry>
+            <key>key</key>
+            <value name="key" value="value"/>
+        </entry>
+    </properties>
+</report>
+```
 
 ## PerfRepo REST Java client
 TBD
