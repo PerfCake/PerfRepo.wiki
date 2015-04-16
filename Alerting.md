@@ -1,6 +1,6 @@
 # Alerting
 
-PerfRepo provides a great feature for detecting performance regression called alerting. The principle is very simple. You set up a condition to specific test that every new test execution's value must hold. If it breaks the condition, PerfRepo sends an email to all users that subscribed to test. Let's see it in practise!
+PerfRepo provides a great feature for detecting performance regression called alerting. The principle is very simple. You set up a condition to specific test and every new test execution's value must hold that condition. If it breaks the condition, PerfRepo sends an email to all users that subscribed to test. Let's see it in practise!
 
 ## Subscription
 First of all, you have to tell PerfRepo that you want to receive all alerts from specific test. To do this, you simple search for the test you want and click "Subscribe for alerts". Now, every time PerfRepo discovers broken condition on this test, it will automatically send you a mail to an email address you have specified in your user profile. Of course, you can subscribe to as many tests as you want.
