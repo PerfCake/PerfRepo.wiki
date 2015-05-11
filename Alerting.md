@@ -33,7 +33,7 @@ The last thing you need to know is how to specify selects and what are the optio
 * `SELECT WHERE id = 1` - selects one specific test execution with specified ID (simple select)
 * `SELECT WHERE id IN (1,2)` - selects specific test executions with ID in the list (multi select)
 * `SELECT WHERE tags = "tag1 tag2"` - selects all test executions that have all the space-separated tags present (it may have more), e.g. it will select test execution with tags `tag1 tag2 tag3`, but won't select the one with tags `tag1 tag3`. (multi select)
-* `* `SELECT WHERE date >= "2015-01-01 00:00"` - selects all test executions that have execution time after specified date. Accepted date format: YYYY-MM-DD HH:mm (multi select)` - selects all test executions that have execution time after specified date. Accepted date format: YYYY-MM-DD HH:mm (multi select)
+* `SELECT WHERE date >= "2015-01-01 00:00"` - selects all test executions that have execution time after specified date. Accepted date format: YYYY-MM-DD HH:mm (multi select)
 * `SELECT WHERE date <= "2015-01-01 00:00"` - selects all test executions that have execution time before specified date. Accepted date format: YYYY-MM-DD HH:mm (multi select)
 * all of the above WHERE clauses joined with `AND` with obvious meaning, e.g. `SELECT WHERE date >= "2015-01-01 00:00" AND WHERE date >= "2015-01-01 00:00" AND tags = "tag1 tag2"` (multi select)
 * `SELECT LAST 1` - selects last test execution similarly to SQL LIMIT. (simple select)
