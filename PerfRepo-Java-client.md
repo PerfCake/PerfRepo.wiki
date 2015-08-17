@@ -1,5 +1,7 @@
 ## PerfRepo Java client
 
+This article describes PerfRepo Java client. For a description of raw REST API refer to [[REST API Wiki page|REST API]].
+
 For easier uploading into PerfRepo, we provide PerfRepo Java client. It's use is more than trivial. You create test execution via builder fluent API and then directly upload it into running instance of PerfRepo. Let's see step by step "tutorial" and then a complete example.
 
 PerfRepo client is also uploaded in Maven Central to maximize easiness of the usage. To use PerfRepo Java client, add following dependency into you `pom.xml`. Please, make sure that you use the came version of client as PerfRepo deployed on your application server. However, we try to keep backward compatibility in REST API, so the need for upgrade of client version should be less than rare.
