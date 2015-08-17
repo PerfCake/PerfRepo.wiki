@@ -1,5 +1,7 @@
 # PerfRepo REST API
 
+This artices describes raw REST API, for more convenient usage you can use PerfRepo Java client which is described on [[PerfRepo Java client Wiki page|PerfRepo Java client]].
+
 For purposes of automatization, PerfRepo comes with very simple REST API. This document should give you all necessary information for using it. First comes description of REST API URLs and it's object structure, second part describes usage of PerfRepo REST Java client, so Java users can jump straight to that and don't have to bother themselves with pure XML endpoints.
 
 ## URL's
@@ -89,6 +91,3 @@ Communication between client and server is done via XML, so we need to know the 
     </properties>
 </report>
 ```
-
-## PerfRepo REST Java client
-TBD
