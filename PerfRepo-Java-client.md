@@ -69,18 +69,18 @@ Let's summarize the whole example, the example is shortened to fully exploit the
 
 ```java
 	TestExecution testExecution = TestExecution.builder()
-		.testId(1L)
-		.name("JDG Client server build #77")
-		.started(new Date())
-		.tag("distributed mode")
-		.tag("tcp")
-		.parameter("git commit message", "[PERFREPO-1] Create REST client Wiki")
-		.parameter("jenking build number", "77")
-		.value("throughput", 77777)
-		.value("requests/sec", 1000, "Client load", "10")
-		.value("requests/sec", 800, "Client load" "20")
-		.comment("This is a checkrun executed for JIRA verification")
-		.build();
+                .testId(1L)
+                .name("JDG Client server build #77")
+                .started(new Date())
+                .tag("distributed mode")
+                .tag("tcp")
+                .parameter("git commit message", "[PERFREPO-1] Create REST client Wiki")
+                .parameter("jenking build number", "77")
+                .value("throughput", 77777.0)
+                .value("requests/sec", 1000.0, "Client load", "10")
+                .value("requests/sec", 800.0, "Client load", "20")
+                .comment("This is a checkrun executed for JIRA verification")
+                .build();
 
     String host = "localhost";
     PerfRepoClient client = new PerfRepoClient(host, "", login, password);
