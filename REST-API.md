@@ -26,6 +26,8 @@ Here comes a list of all REST URL's available in PerfRepo.
    * GET `/rest/report/{reportId}` - get report with all properties
    * POST `/rest/report/create` - create a new report
    * DELETE `/rest/report/{reportId}` - delete reporn and its properties
+* Info methods
+   * GET `/rest/info/version` - returns plain text version of PerfRepo deployed on server
 * Returned HTTP statuses
    * GET methods, on success, return HTTP STATUS 200 (OK) with requested entity
    * POST methods, on success, return HTTP STATUS 201 (Created) with properly set Location header, returned entity contains id of newly created object
