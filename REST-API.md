@@ -18,6 +18,7 @@ Here comes a list of all REST URL's available in PerfRepo.
 * Test execution related methods
    * GET `/rest/testExecution/{testExecutionId}` - get test execution with all subobjects
    * POST `/rest/testExecution/create` - create a new test execution
+   * POST `/rest/testExecution/update/{testExecutionId}` - update existing test execution
    * DELETE `/rest/testExecution/{testExecutionId}` - delete test execution and all subobjects
    * POST `/rest/testExecution/addValue` - add value to existing test execution
    * GET `/rest/testExecution/attachment/{attachmentId}` - get attachment
