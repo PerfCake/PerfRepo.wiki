@@ -23,6 +23,7 @@ Here comes a list of all REST URL's available in PerfRepo.
    * POST `/rest/testExecution/addValue` - add value to existing test execution
    * GET `/rest/testExecution/attachment/{attachmentId}` - get attachment
    * POST `/rest/testExecution/{testExecutionId}/addAttachment` - add new attachment to an existing test execution
+   * POST `/rest/testExecution/search` - search for test executions
 * Reports related methods
    * GET `/rest/report/{reportId}` - get report with all properties
    * POST `/rest/report/create` - create a new report
@@ -80,6 +81,31 @@ Communication between client and server is done via XML, so we need to know the 
     </values>
 </testExecution>
 ``` 
+* Test execution search criteria entity - in order to search test executions via REST using the `/rest/testExecution/search` URL, you need to post the criteria object, which has following format (every element is optional, so you can combine it to create complex search criteria):
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<test-execution-search>
+    <ids> <!-- IDs of the test executions to retrieve several exactly known test executions -->
+        <id>4739</id>
+        <id>4740</id>
+    </ids>
+    <executed-after>YYYY-MM-DD HH:ss</executed-after> <!-- filtering by execution timestamp -->
+    <executed-before>YYYY-MM-DD HH:ss</executed-before>
+    <test-uid>test-uid</test-uid> <!-- filter by assigned test UID -->
+    <test-name>testName</test-name> <!-- filter by assigned test name -->
+    <tags>tag1 tag2</tags> <!-- space separated list of tags -->
+    <parameters>
+        <parameter> <!-- filtering by test execution parameters -->          
+            <name>param1</name>
+            <value>value1</value>
+        </parameter>
+    </parameters>
+    <limit-from>0</limit-from> <!-- index of the test execution in the list to be started from, used for pagination -->
+    <how-many>10</how-many> <!-- limit number of test executions retrieved -->
+    <group-filter>MY_GROUPS</group-filter> <!-- filter by groups that the test is assigned to, possible values MY_GROUPS, ALL_GROUPS -->
+    <order-by>DATE_ASC</order-by> <!-- ordering of the result -->    
+</test-execution-search>
+```
 * Attachment - TBD
 * Metric - TBD
 * Report - at the first sign, the structure of properties has extra `entry` tag and the `key` is repeated twice. This is done because they're internally stored as Map for easier manipulation. Also note the `user` attribute, because every report is assigned to specific user. Allowed options for `type` are (so far) `Metric` and `TestGroupReport`.
