@@ -107,7 +107,7 @@ Following rules and/or limitations apply to multi value alerting with grouping f
 
 The actual formula for this use case is: ```MULTIVALUE GROUPING CONDITION ... DEFINE ...```
 
-So how is grouping actually applied on multivalue test? (e.g. on `result for instance)
+So how is grouping actually applied on multivalue test? (e.g. on `result` for instance)
 Ok, say you use AVG as a grouping function in your alert. Then PerfRepo will look at the `result` (currently added execution) and sum up all values of desired metric, then divide it by number of points on x-axis (number of iterations in my example above). Just a plain simple average function. When a variable defined by you selects multiple test executions (e.g. using `LAST 5`) the process is done for each execution separately and then repeated for gathered results again resulting in a single value.
 
 So in the end multi value grouping always results in a simple comparison of single values. Just keep in mind how it is done.
