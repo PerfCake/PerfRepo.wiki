@@ -27,7 +27,8 @@ Here comes a list of all REST URL's available in PerfRepo.
 * Reports related methods
    * GET `/rest/report/{reportId}` - get report with all properties
    * POST `/rest/report/create` - create a new report
-   * DELETE `/rest/report/{reportId}` - delete reporn and its properties
+   * DELETE `/rest/report/{reportId}` - delete report and its properties
+   * POST `/rest/report/{reportId}/addPermission` - add permission to report
 * Info methods
    * GET `/rest/info/version` - returns plain text version of PerfRepo deployed on server
 * Returned HTTP statuses
@@ -120,3 +121,15 @@ Communication between client and server is done via XML, so we need to know the 
     </properties>
 </report>
 ```
+* Permission - for adding permissions to reports
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<report-permission>
+    <access-type>READ</access-type>
+    <group-id>1</group-id>
+    <access-level>PUBLIC</access-level>
+    <report-id>25</report-id>
+    <user-id>7</user-id>
+</report-permission>
+```
+
