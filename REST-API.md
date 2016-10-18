@@ -121,15 +121,15 @@ Communication between client and server is done via XML, so we need to know the 
     </properties>
 </report>
 ```
-* Permission - for adding permissions to reports
+* Permission - for adding permissions to reports. The dependence of elements is following. If `access-level` is GROUP, then `group-id` must be specified. If `access-level` is USER, than `user-id` must be specified. If `access-level` is PUBLIC, none of `user-id` or `group-id` is relevant. With `access-level` public, the report is available even without logging in.
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <report-permission>
-    <access-type>READ</access-type>
-    <group-id>1</group-id>
-    <access-level>PUBLIC</access-level>
-    <report-id>25</report-id>
-    <user-id>7</user-id>
+    <access-type>READ</access-type> <!-- possible values: READ, WRITE -->
+    <group-id>1</group-id> <!-- must be specified if access-level == GROUP -->
+    <access-level>PUBLIC</access-level> <!-- possible values: USER, GROUP, PUBLIC -->
+    <report-id>25</report-id> <!-- always mandatory -->
+    <user-id>7</user-id>  <!-- must be specified if access-level == USER -->
 </report-permission>
 ```
 
