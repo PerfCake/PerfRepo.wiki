@@ -25,10 +25,10 @@ Here comes a list of all REST URL's available in PerfRepo.
    * POST `/rest/testExecution/{testExecutionId}/addAttachment` - add new attachment to an existing test execution
    * POST `/rest/testExecution/search` - search for test executions
 * Reports related methods
-   * GET `/rest/report/{reportId}` - get report with all properties
+   * GET `/rest/report/id/{reportId}` - get report with all properties
    * POST `/rest/report/create` - create a new report
-   * DELETE `/rest/report/{reportId}` - delete report and its properties
-   * POST `/rest/report/{reportId}/addPermission` - add permission to report
+   * DELETE `/rest/report/id/{reportId}` - delete report and its properties
+   * POST `/rest/report/id/{reportId}/addPermission` - add permission to report
 * Info methods
    * GET `/rest/info/version` - returns plain text version of PerfRepo deployed on server
 * Returned HTTP statuses
