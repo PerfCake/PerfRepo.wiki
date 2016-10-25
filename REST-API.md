@@ -29,6 +29,8 @@ Here comes a list of all REST URL's available in PerfRepo.
    * POST `/rest/report/create` - create a new report
    * DELETE `/rest/report/id/{reportId}` - delete report and its properties
    * POST `/rest/report/id/{reportId}/addPermission` - add permission to report
+   * POST `/rest/report/id/{reportId}/updatePermsission` - update permission of report
+   * POST `/rest/report/id/{reportId}/deletePermission` - delete permission from report. You have to post the permission entity that you want to delete.
 * Info methods
    * GET `/rest/info/version` - returns plain text version of PerfRepo deployed on server
 * Returned HTTP statuses
