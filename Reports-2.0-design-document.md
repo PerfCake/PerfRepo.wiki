@@ -73,7 +73,8 @@ Using continuous integration, we produce results every day. We want to see if so
 TODO
 
 # Boxplot report
-TODO
+TODO: correct it a bit but the idea is true.
+Boxplot report is completely the same as metric history report with only one difference - it is targeted to multivalue test executions, so for every data point, it draws a box plot instead of a single point.
     
 
 
