@@ -8,7 +8,8 @@ This document should describe in detail purposes of various reports, usecases, c
     * Defines access level - public, user or group level.
         * If a user level is selected, you must also select a user that will be assigned to this permission.
         * If a group level is selected, you must also select a group that will be assigned to this permission.
-        * If public access level is selected, you don't provide anything else.   
+        * If public access level is selected, you don't provide anything else.  
+    * Public write should not be allowed. 
 
 # Table comparison report
 ## Description
